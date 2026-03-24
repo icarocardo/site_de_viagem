@@ -1,0 +1,74 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.menu {
+    background-color: #1e73be;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.menu a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.banner {
+    background-image: url("https://th.bing.com/th/id/R.395f260b87ee0c465e3449a49d6791b2?rik=8mRW0Ce%2f0vS0dw&riu=http%3a%2f%2fhypescience.com%2fwp-content%2fuploads%2f2010%2f10%2fpiramides.jpg&ehk=y1P7jIu1VK0R4qnO2EQrJftzgYPpsqazs3C5yJ3Zxlg%3d&risl=&pid=ImgRaw&r=0");
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    color: white;
+    text-align: center;
+    padding-top: 120px;
+}
+.secao {
+    text-align: center;
+    padding: 40px 20px;
+}
+.card {
+    display: inline-block;
+    width: 250px;
+    margin: 15px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    background-color: #f9f9f9;
+    vertical-align: top;
+    border-radius: 10px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.contato {
+    background-color: #dfeef7;
+    padding: 40px;
+    text-align: center;
+}
+
+input, textarea {
+    width: 300px;
+    padding: 10px;
+    margin: 10px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: orange;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+.rodape {
+    background-color: #1e73be;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
